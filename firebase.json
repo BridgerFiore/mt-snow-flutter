@@ -1,0 +1,27 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mt-snow",
+          "configurations": {
+            "macos": "1:591227383257:ios:3161699dc67d359287fdc8",
+            "web": "1:591227383257:web:cd854121fcfe038387fdc8",
+            "windows": "1:591227383257:web:af0d1ec3d0c4091687fdc8"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "source": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "frameworksBackend": {
+      "region": "us-west1"
+    }
+  }
+}
